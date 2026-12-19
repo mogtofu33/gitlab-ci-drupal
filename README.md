@@ -1,5 +1,11 @@
 # GitLab CI for Drupal 11+
 
+> **This project is archived and no longer maintained.**  
+> Use the Drupal.org [GitLab Templates](https://project.pages.drupalcode.org/gitlab_templates/)
+> instead. They also work on gitlab.com or a self-hosted GitLab, see
+> [Set up](https://project.pages.drupalcode.org/gitlab_templates/info/setup/).  
+> Existing pipelines keep working: branches, tags and Docker images stay available.
+
 > Since 2022 Drupal.org provide a **great** [GitLab CI integration](https://www.drupal.org/docs/develop/git/using-gitlab-to-contribute-to-drupal/gitlab-ci), this project was created before
 and is not related to the official Drupal way of using GitLab CI with a Drupal.org
 module or theme.  
